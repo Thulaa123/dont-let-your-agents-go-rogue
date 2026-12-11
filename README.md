@@ -1,6 +1,6 @@
 # GSP542: Secure Agent Egress with Agent Gateway and Model Armor (Challenge Lab)
 
-Step-by-step instructions. Lab link: https://www.skills.google/focuses/168191
+Step-by-step instructions. Lab link: [GSP542 Challenge Lab](https://www.skills.google/focuses/168191?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&parent=catalog&search_id=107861513)
 
 Each step has commands to copy into Cloud Shell, **✅ what you should see**, and **🛑 what to do if it fails**. Wait at each **🙋 Checkpoint** before moving on.
 
@@ -18,7 +18,7 @@ Each step has commands to copy into Cloud Shell, **✅ what you should see**, an
 
 ## Task 0. Start the lab and set up Cloud Shell
 
-**0.1** Open the lab: https://www.skills.google/focuses/168191 and click **Start Lab**.
+**0.1** Open the lab: [GSP542 Challenge Lab](https://www.skills.google/focuses/168191?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&parent=catalog&search_id=107861513) and click **Start Lab**.
 
 **0.2** Right-click **Open Google Cloud console** and choose **Open link in incognito window**.
 Sign in with the **lab's username and password** from the left panel. Never use your own Google account.
